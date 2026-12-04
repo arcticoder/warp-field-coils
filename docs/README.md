@@ -2,9 +2,7 @@
 
 ## Related Repositories
 
-- [energy](https://github.com/arcticoder/energy): Central meta-repo for all energy, quantum, and warp field research. This warp field system is a core component of the energy ecosystem.
 - [lqg-ftl-metric-engineering](https://github.com/arcticoder/lqg-ftl-metric-engineering): Primary integration for zero-exotic-energy FTL metric engineering with LQG polymer corrections.
-- [artificial-gravity-field-generator](https://github.com/arcticoder/artificial-gravity-field-generator): Provides artificial gravity for safety-critical warp field operations.
 - [unified-lqg](https://github.com/arcticoder/unified-lqg): Supplies LQG quantum geometry framework and spacetime manipulation capabilities.
 - [negative-energy-generator](https://github.com/arcticoder/negative-energy-generator): Integrated energy source for warp field generation with 242M× efficiency enhancement.
 
@@ -135,7 +133,7 @@ All repositories are part of the [arcticoder](https://github.com/arcticoder) eco
 - **Core LQG Framework**: `unified-lqg`, `lqg-polymer-field-generator`, `lqg-positive-matter-assembler`
 - **Simulation & Control**: `enhanced-simulation-hardware-abstraction-framework`, `warp-spacetime-stability-controller`
 - **Precision Enhancement**: `lqg-volume-quantization-controller`, `casimir-nanopositioning-platform`
-- **Medical Integration**: `artificial-gravity-field-generator`, `polymer-fusion-framework`
+- **Medical Integration**: `polymer-fusion-framework`
 - **Advanced Systems**: `polymerized-lqg-matter-transporter`, `polymerized-lqg-replicator-recycler`
 - **Energy Ecosystem**: `energy`, `lqg-ftl-metric-engineering`
    - **Positive Energy Constraint**: T_μν ≥ 0 enforcement eliminating exotic matter
@@ -300,7 +298,6 @@ All repositories are part of the [arcticoder](https://github.com/arcticoder) eco
 - **`lqg-polymer-field-generator`** ✅ - Generate sinc(πμ) enhancement fields for 242M× energy reduction
 - **`enhanced-simulation-hardware-abstraction-framework`** ✅ - Digital twin architecture with 64³ resolution and 10× amplification
 - **`lqg-volume-quantization-controller`** ✅ - SU(2) control for discrete spacetime patches and quantum coherence
-- **`artificial-gravity-field-generator`** ✅ - Field generation experience and advanced stress-energy control
 
 #### **🏥 Medical Tractor Array - REVOLUTIONARY PRODUCTION COMPLETE ✅**
 
@@ -436,7 +433,6 @@ All repositories are part of the [arcticoder](https://github.com/arcticoder) eco
 12. **`warp-curvature-analysis`** - Curvature analysis for SIF structural coupling
 
 **Cross-System Integration (Tier 4 - Integration)**:
-13. **`artificial-gravity-field-generator`** - Field generation experience for SIF systems
 14. **`negative-energy-generator`** - Energy manipulation for positive-energy SIF optimization
 15. **`elemental-transmutator`** - Matter manipulation integration with SIF protection
 16. **`polymerized-lqg-matter-transporter`** - Matter transport protection via SIF systems
@@ -461,7 +457,6 @@ All repositories are part of the [arcticoder](https://github.com/arcticoder) eco
 11. **`warp-lqg-midisuperspace`** - LQG midisuperspace quantization framework
 
 **Supporting Systems (Tier 4)**:
-12. **`artificial-gravity-field-generator`** - Gravitational field manipulation experience
 13. **`negative-energy-generator`** - Energy manipulation algorithms (for positive-energy optimization)
 14. **`warp-bubble-qft`** - QFT calculations in curved spacetime backgrounds
 

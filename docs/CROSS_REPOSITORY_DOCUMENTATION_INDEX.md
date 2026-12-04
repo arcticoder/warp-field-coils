@@ -29,10 +29,8 @@ The Enhanced LQG Closed-Loop Field Control System represents a revolutionary bre
 #### Supporting Systems
 - **[lqg-volume-quantization-controller](https://github.com/user/lqg-volume-quantization-controller)** - Volume quantization support
 - **[lqg-positive-matter-assembler](https://github.com/user/lqg-positive-matter-assembler)** - Positive matter assembly
-- **[artificial-gravity-field-generator](https://github.com/user/artificial-gravity-field-generator)** - Gravity field generation
 
 #### Energy Ecosystem
-- **[energy](https://github.com/user/energy)** - Cross-repository coordination and UQ tracking
   - Integration Tracking: COMPLETE ✅
   - UQ Resolution: All critical concerns resolved
   - Cross-system Validation: 98.5% comprehensive
