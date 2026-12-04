@@ -154,7 +154,7 @@ def generate_lqg_spacetime_probe(target_coordinates, angle):
 # Enhanced Simulation Framework Integration - ACTIVE
 framework_paths = [
     Path(__file__).parent.parent.parent / "enhanced-simulation-hardware-abstraction-framework",
-    Path("C:/Users/echo_/Code/asciimath/enhanced-simulation-hardware-abstraction-framework"),
+    Path("<workspace>/enhanced-simulation-hardware-abstraction-framework"),
     Path("../enhanced-simulation-hardware-abstraction-framework"),
     Path("../../enhanced-simulation-hardware-abstraction-framework")
 ]
