@@ -41,7 +41,6 @@ from pathlib import Path
 # Enhanced Simulation Framework integration with multiple fallback strategies
 framework_paths = [
     Path(__file__).parents[4] / "enhanced-simulation-hardware-abstraction-framework" / "src",
-    Path("C:/Users/echo_/Code/asciimath/enhanced-simulation-hardware-abstraction-framework/src"),
     Path(__file__).parents[2] / "enhanced-simulation-hardware-abstraction-framework" / "src"
 ]
 

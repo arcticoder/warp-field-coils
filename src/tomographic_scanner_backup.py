@@ -41,7 +41,6 @@ try:
     # Multi-path resolution for Enhanced Simulation Framework
     framework_paths = [
         Path(__file__).parent.parent.parent / "enhanced-simulation-hardware-abstraction-framework",
-        Path("C:/Users/echo_/Code/asciimath/enhanced-simulation-hardware-abstraction-framework"),
         Path("../enhanced-simulation-hardware-abstraction-framework"),
         Path("../../enhanced-simulation-hardware-abstraction-framework")
     ]
